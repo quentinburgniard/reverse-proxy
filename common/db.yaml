@@ -27,8 +27,10 @@ spec:
     spec:
       containers:
         - name: mariadb
-          image: mariadb:12.1.2
+          image: mariadb:12.3.3
           env:
+            - name: MARIADB_AUTO_UPGRADE
+              value: "1"
             - name: MARIADB_DATABASE
               valueFrom:
                 configMapKeyRef:

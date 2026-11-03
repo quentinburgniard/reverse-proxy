@@ -27,7 +27,7 @@ spec:
         - name: ghcr
       containers:
         - name: portfolio-digitalleman
-          image: ghcr.io/quentinburgniard/portfolio:1.5.2
+          image: ghcr.io/quentinburgniard/portfolio:1.5.3
           env:
             - name: API_ID
               valueFrom:
@@ -91,7 +91,7 @@ spec:
         - name: ghcr
       containers:
         - name: portfolio-quentinburgniard
-          image: ghcr.io/quentinburgniard/portfolio:1.5.2
+          image: ghcr.io/quentinburgniard/portfolio:1.5.3
           env:
             - name: API_ID
               valueFrom:
