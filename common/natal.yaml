@@ -43,7 +43,7 @@ spec:
         fsGroup: 10001
       containers:
         - name: natal
-          image: ghcr.io/quentinburgniard/natal:1.0.2
+          image: ghcr.io/quentinburgniard/natal:1.0.3
           ports:
             - name: http
               containerPort: 8080
