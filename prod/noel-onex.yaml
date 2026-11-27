@@ -1,0 +1,24 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: noel-onex
+  annotations:
+    cert-manager.io/cluster-issuer: cert
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts:
+        - noel.digitallemon.com
+      secretName: noel-onex-tls
+  rules:
+    - host: noel.digitallemon.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: noel-onex
+                port:
+                  number: 80
