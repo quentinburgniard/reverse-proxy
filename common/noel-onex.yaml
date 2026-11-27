@@ -43,7 +43,7 @@ spec:
         fsGroup: 10001
       containers:
         - name: noel-onex
-          image: ghcr.io/quentinburgniard/noel-onex:1.0.5
+          image: ghcr.io/quentinburgniard/noel-onex:1.0.6
           ports:
             - name: http
               containerPort: 8080
