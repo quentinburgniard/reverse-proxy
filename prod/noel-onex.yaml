@@ -9,10 +9,10 @@ spec:
   ingressClassName: nginx
   tls:
     - hosts:
-        - noel.digitallemon.com
+        - noel.digitalleman.com
       secretName: noel-onex-tls
   rules:
-    - host: noel.digitallemon.com
+    - host: noel.digitalleman.com
       http:
         paths:
           - path: /
